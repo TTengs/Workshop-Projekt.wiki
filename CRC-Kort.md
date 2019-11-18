@@ -1,1 +1,0 @@
-[Docs med CRC Kort](https://docs.google.com/document/d/1ZDCRmJ-Uvdup_TwRGJcYFYgMS2LtxeEPeDIsw-YjIGU/edit?usp=sharing)
