@@ -1,1 +1,0 @@
-[Docs med kravspecifikation](https://docs.google.com/document/d/1PMU9znvjfvUKuqTqzYkHE0KKg7QS66QfZsc0eipdaTA/edit?usp=sharing)
